@@ -18,7 +18,7 @@ import { toast } from 'sonner@2.0.3';
 
 const fmtDate = (d: string) => {
   if (!d) return '—';
-  const [y, m, day] = d.split('-');
+  const [y, m, day] = d.slice(0, 10).split('-');
   return `${day}/${m}/${y}`;
 };
 
